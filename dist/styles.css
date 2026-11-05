@@ -77,4 +77,10 @@ h2{font-size:40px;line-height:1.25;letter-spacing:-1.8px}.section-heading{displa
 .contact-email>.email-address{min-width:0;margin-left:0;color:inherit;overflow-wrap:anywhere}
 .contact-email>.email-arrow{margin-left:0}
 @media(max-width:360px){.contact-email{font-size:16px;gap:9px}}
+.workflow-heading{font-size:13px}
+.workflow-visual strong{font-size:13px}
+.workflow-visual small{font-size:12px}
+.workflow-visual>p{font-size:10px}
+@media(max-width:950px){.workflow-heading{font-size:12px}.workflow-visual small{font-size:11px}}
+@media(max-width:760px){.workflow-heading{font-size:14px}.workflow-visual strong{font-size:15px}.workflow-visual small{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

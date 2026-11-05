@@ -49,4 +49,4 @@ Free plans, usage limits, and provider terms can change; no provider's lifetime 
 
 ## Content basis
 
-The user requested a site with a service-first structure inspired by https://conseroglobal.com/. Nikhara Global has its own design, wording, logo treatment, imagery, and interactions. Accounting resource articles provide general educational information; engagements, professional requirements, and service scope must be agreed separately.
+The user requested a site with a service-first structure inspired by https://bookeepingglobal.com/. Nikhara Global has its own design, wording, logo treatment, imagery, and interactions. Accounting resource articles provide general educational information; engagements, professional requirements, and service scope must be agreed separately.
