@@ -1,4 +1,16 @@
-/* Adapted from the supplied ClosePreview component. Scoped to the hero artwork. */
+/* Hero headline and dashboard, matching the supplied design references. */
+.hero h1 {
+  color: #172e32;
+  font-weight: 650;
+}
+.hero h1 .hero-decisions {
+  display: inline-block;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -2px;
+  color: #256357;
+}
 .preview-scene {
   position: relative;
   width: 100%;
