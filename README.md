@@ -22,7 +22,7 @@ Then visit `http://localhost:4173`.
 
 ## Contact and inquiries
 
-The business name is **Nikhara Global**. The contact address is **support@nikhara.in**.
+The business name is **Nikhara Global**. The contact address is **support@nikharaglobal.com**.
 
 The form prepares an email; it does not send or save submissions to a server. Visitors review the prepared inquiry and send it in their own email app, or copy it into webmail. The confirmation explicitly says the message has not yet been sent. No third-party form account or API key is needed. A managed form service or backend can be added later if automatic delivery is required.
 

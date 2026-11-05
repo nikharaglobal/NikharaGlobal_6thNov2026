@@ -388,7 +388,7 @@
       if (!navigator.clipboard?.writeText) throw new Error('Clipboard API unavailable');
       await navigator.clipboard.writeText(text);
       button.textContent = 'Inquiry copied';
-      toast('Inquiry copied. Paste it into an email to support@nikhara.in.');
+      toast('Inquiry copied. Paste it into an email to support@nikharaglobal.com.');
     } catch {
       let field = $('#inquiry-copy-fallback', content);
       if (!field) {
@@ -421,13 +421,13 @@
       `Service: ${value('service')}`, '', 'About our needs:', value('message') || 'I would like help defining the right scope.', '',
       'Please contact me using the work email above.'
     ].join('\n');
-    const mailto = `mailto:support@nikhara.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    const copy = `To: support@nikhara.in\nSubject: ${subject}\n\n${body}`;
+    const mailto = `mailto:support@nikharaglobal.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const copy = `To: support@nikharaglobal.com\nSubject: ${subject}\n\n${body}`;
     showDialog(() => {
       heading('YOUR INQUIRY IS READY', 'One last step: send your email.');
-      content.append(el('p', 'Your inquiry has been prepared, but it has not been sent. Choose “Open email app,” review the message, and send it from your email account. If you use webmail or no email app opens, copy the inquiry and paste it into a new message to support@nikhara.in.'));
+      content.append(el('p', 'Your inquiry has been prepared, but it has not been sent. Choose “Open email app,” review the message, and send it from your email account. If you use webmail or no email app opens, copy the inquiry and paste it into a new message to support@nikharaglobal.com.'));
       const preview = el('div', undefined, 'inquiry-preview');
-      preview.append(el('h3', 'Prepared message'), el('p', `To: support@nikhara.in`), el('p', `Subject: ${subject}`));
+      preview.append(el('h3', 'Prepared message'), el('p', `To: support@nikharaglobal.com`), el('p', `Subject: ${subject}`));
       const bodyPreview = el('p', body);
       bodyPreview.style.whiteSpace = 'pre-wrap';
       preview.append(bodyPreview);
@@ -445,7 +445,7 @@
       title: 'Privacy',
       blocks: [
         ['Your inquiry stays in your browser until you send it', 'The contact form prepares an email on your device. It does not submit your information to a website database or mailing list. The prepared message includes the details you enter. You decide whether to send it through your email provider. Please do not include passwords, banking details, or confidential financial records.'],
-        ['Email correspondence', 'If you email support@nikhara.in, your email provider and our email provider process that message. We use the information you provide to respond to your inquiry and discuss the services you request. You can contact the same address with a question about your correspondence or to request its deletion, subject to applicable recordkeeping requirements.'],
+        ['Email correspondence', 'If you email support@nikharaglobal.com, your email provider and our email provider process that message. We use the information you provide to respond to your inquiry and discuss the services you request. You can contact the same address with a question about your correspondence or to request its deletion, subject to applicable recordkeeping requirements.'],
         ['Cookies, analytics, and external services', 'This website’s code does not use advertising trackers, analytics scripts, or browser storage to save your form entries. Fonts are requested from Google Fonts, which receives connection information such as your IP address. The hosting provider may also process connection information and security logs under its own policies. Email links rely on your chosen email application or provider.'],
         ['Before sharing business records', 'An initial inquiry is not a secure document portal. Access, confidentiality requirements, and the appropriate method for sharing business records are agreed separately before service delivery.']
       ]
@@ -457,7 +457,7 @@
         ['Services and responsibilities', 'Fees, deliverables, timelines, access permissions, confidentiality requirements, and responsibilities are defined in a separate written agreement. Your business retains the approvals and decisions assigned to it in that agreement. Website descriptions do not guarantee particular financial results.'],
         ['Educational resources', 'Articles and insights are general educational information. They are not individualized tax, legal, investment, audit, or assurance advice. Consult an appropriately qualified adviser about requirements that apply to your business.'],
         ['Software names and website availability', 'QuickBooks, Sage, Xero, and Zoho Books are the property of their respective owners. Mentioning them does not imply partnership, endorsement, or certification. Software suitability and editions are confirmed during discovery. Website and email availability depend on the relevant service providers.'],
-        ['Questions', 'For questions about the website or a proposed engagement, contact support@nikhara.in.']
+        ['Questions', 'For questions about the website or a proposed engagement, contact support@nikharaglobal.com.']
       ]
     }
   };
