@@ -35,4 +35,17 @@ h2{font-size:40px;line-height:1.25;letter-spacing:-1.8px}.section-heading{displa
 @media(max-width:1150px){.hero .eyebrow{font-size:9px}}
 @media(max-width:950px){.software-strip-grid>p{font-size:10px}}
 @media(max-width:760px){.section-heading .eyebrow,.why-copy .eyebrow,.process-heading .eyebrow,.faq-grid .eyebrow,.contact-copy .eyebrow{font-size:11px}.contact-copy>p:not(.eyebrow){font-size:16px}.footer-grid>div:not(.footer-brand)>h3{font-size:15px}}
+.utility-content{justify-content:flex-end}
+.hero-note{font-size:12px}
+.software-strip-grid>p{font-size:12px}
+.additional-services>p{font-size:11px}
+.additional-services>button{font-size:14px}
+.process-heading>p{font-size:14px}
+#software .section-intro,#resources .section-intro{font-size:15px;font-weight:700}
+.software-note{font-size:12px}
+.contact-form>p:not(.form-note){font-size:13px}
+.contact-form h3{font-size:26px}
+@media(max-width:1000px){#software .section-intro,#resources .section-intro{font-size:14px}}
+@media(max-width:950px){.hero-note{font-size:11px}.software-strip-grid>p{font-size:11px}.process-heading>p{font-size:13px}}
+@media(max-width:760px){.additional-services>p{font-size:10px}.additional-services>button{font-size:13px}.process-heading>p{font-size:14px}.software-note{font-size:13px}.contact-form>p:not(.form-note){font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
